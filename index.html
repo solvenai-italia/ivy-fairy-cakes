@@ -30,6 +30,21 @@
     @media(max-width:940px){.wordmark{width:175px}.navlinks{gap:15px}.hero-grid{gap:10px}.hero-visual{min-height:410px}.trust-grid{grid-template-columns:repeat(2,1fr);row-gap:14px}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3){border-top:1px solid var(--line);padding-top:15px}.trust-item:nth-child(4){border-top:1px solid var(--line);border-right:0;padding-top:15px}.cake-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:700px){.topline .wrap{justify-content:center}.topline .top-social{display:none}.nav{height:72px}.wordmark{width:178px}.nav-cta{display:none}.menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:rgba(255,253,253,.98);padding:18px 24px 23px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}.navlinks.open{display:flex}.hero{padding:48px 0 40px}.hero-grid{grid-template-columns:1fr}.hero-content{text-align:center}.hero-copy{margin-inline:auto}.hero-actions{justify-content:center}.hero-meta{justify-content:center}.hero-visual{min-height:330px;margin-top:6px}.hero-badge{width:min(370px,88%)}.badge-halo{width:min(350px,88%)}.floating-note{left:3%;bottom:9px}.trust-grid{padding:17px 0}.trust-item{justify-content:flex-start}.trust-item strong{font-size:.82rem}section{padding:64px 0}.menu-panel,.personal-grid{grid-template-columns:1fr}.personal-grid{gap:27px}.delivery-grid{grid-template-columns:1fr}.section-head{margin-bottom:28px}}
     @media(max-width:480px){.wrap{width:calc(100% - 30px)}.wordmark{width:155px}.hero h1{font-size:2.55rem}.hero-copy{font-size:.98rem}.hero-actions .btn{width:100%}.hero-visual{min-height:285px}.hero-badge{width:min(310px,92%)}.badge-halo{width:min(300px,92%)}.floating-note{font-size:.69rem;padding:8px 11px}.trust-grid{grid-template-columns:1fr 1fr;gap:10px 5px}.trust-item{gap:8px;padding:6px 4px}.trust-icon{width:33px;height:33px;font-size:1rem}.trust-item span:last-child{font-size:.69rem}.cake-grid{gap:12px}.cake-art{height:135px}.cake-svg{width:140px;height:115px}.cake-card-body{padding:14px}.cake-card h3{font-size:1.08rem}.cake-card p{font-size:.8rem}.menu-card{padding:22px}.contact-details{gap:12px;flex-direction:column}.footer-inner{justify-content:center;text-align:center}}
+    /* Responsive hero artwork: keep the complete approved badge visible at every breakpoint. */
+    .hero-visual{min-height:clamp(390px,42vw,500px);padding:12px 0 34px;overflow:visible}
+    .hero-badge{width:min(500px,100%);max-width:100%;height:auto;max-height:none;object-fit:contain}
+    .badge-halo{width:min(490px,100%);max-width:100%}
+    @media(max-width:700px){
+      .hero-visual{min-height:0;padding:14px 0 46px;margin-top:8px}
+      .hero-badge{width:min(390px,100%)}
+      .badge-halo{width:min(370px,96%)}
+    }
+    @media(max-width:480px){
+      .hero-visual{min-height:0;padding:12px 0 48px}
+      .hero-badge{width:100%;max-width:360px}
+      .badge-halo{width:min(340px,96%)}
+      .floating-note{left:0;bottom:4px}
+    }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
   </style>
 </head>
