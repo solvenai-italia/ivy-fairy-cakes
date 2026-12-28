@@ -1,27 +1,19 @@
-# IVY FAIRY CAKES
+# IVY FAIRY CAKES — Website V2
 
-Official website for IVY FAIRY CAKES — a SOLVEN brand.
+Static Italian-language website for IVY FAIRY CAKES, published with GitHub Pages.
 
-## Project
-
-- **Brand:** IVY FAIRY CAKES
 - **Location:** Verona, Italy
-- **Website (GitHub Pages):** https://solvenai-italia.github.io/ivy-fairy-cakes/
-- **Contact:** ivyfairycakes@gmail.com
+- **Temporary website:** https://solvenai-italia.github.io/ivy-fairy-cakes/
 - **WhatsApp:** +39 329 828 6688
+- **Email:** ivyfairycakes@gmail.com
+- **Social:** TikTok @ishk.madu
 
 ## Deployment
+GitHub Pages → Deploy from a branch → `main` → `/ (root)`.
 
-This repository is configured for a static GitHub Pages website. The homepage is `index.html`.
+## Website scope
+Informational and enquiry website. It has no online checkout or automated order confirmation. Availability, final quote, and pickup/delivery arrangements are confirmed directly with the customer.
 
-To enable Pages, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+The cake-category illustrations are decorative graphics, not photographs of completed customer orders. The fairy badge artwork is the approved sticker-style brand graphic; the separate turquoise script wordmark is recreated as live text for crisp responsive rendering.
 
-## V1 scope
-
-Italian-language, mobile-responsive brand homepage, indicative cake catalogue, custom order explanation, enquiry buttons, and contact details.
-
-## Important
-
-V1 is an informational enquiry website, not an online checkout. Public commercial operation, order acceptance, food-safety compliance, ingredient/allergen declarations, and final commercial conditions must be validated by the business owner before use.
-
-Prices shown are the recorded working price list and must be reconfirmed before launch.
+Business information and prices should be rechecked by the owner before commercial use.
